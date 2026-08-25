@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undisturb Deeplink Tester</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --btn-green: #22c55e;
+      --btn-green-hover: #16a34a;
+      --btn-green-active: #15803d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border-radius: 16px;
+      padding: 32px 24px;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+
+    .deeplink-btn {
+      display: inline-block;
+      width: 100%;
+      padding: 16px 24px;
+      background-color: var(--btn-green);
+      color: #ffffff;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 12px;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+      box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);
+    }
+
+    .deeplink-btn:hover {
+      background-color: var(--btn-green-hover);
+    }
+
+    .deeplink-btn:active {
+      background-color: var(--btn-green-active);
+      transform: scale(0.98);
+    }
+
+    .url-display {
+      margin-top: 20px;
+      padding: 12px;
+      background-color: rgba(0, 0, 0, 0.2);
+      border-radius: 8px;
+      font-family: monospace;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Undisturb Deeplink Test</h1>
+    <p>Tap the button below to test opening the Undisturb app deeplink on your device.</p>
+    
+    <a href="undisturb://join/ELBONTECH-ORGANISATION-2026" class="deeplink-btn">
+      Join ELBONTECH Organisation
+    </a>
+
+    <div class="url-display">
+      undisturb://join/ELBONTECH-ORGANISATION-2026
+    </div>
+  </div>
+</body>
+</html>
